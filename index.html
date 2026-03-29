@@ -528,7 +528,7 @@
       pageStyle.id = 'dynamic-page-style';
       document.head.appendChild(pageStyle);
     }
-    const s = size === 'a3' ? '420mm 297mm' : '297mm 210mm';
+    const s = size === 'a3' ? 'A3 landscape' : 'A4 landscape';
     pageStyle.textContent = `@media print { @page { size: ${s}; margin: 0 !important; } }`;
     window.print();
   }
