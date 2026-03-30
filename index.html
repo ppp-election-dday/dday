@@ -318,9 +318,9 @@
   /* ══════════════
      프린트 — 용지 꽉 차게
      ══════════════ */
-  @media print {
-    @page { margin: 0 !important; }
+  @page { size: A3 landscape; margin: 0 !important; }
 
+  @media print {
     html, body {
       width: 100% !important;
       height: 100% !important;
@@ -529,7 +529,7 @@
       document.head.appendChild(pageStyle);
     }
     const s = size === 'a3' ? 'A3 landscape' : 'A4 landscape';
-    pageStyle.textContent = `@media print { @page { size: ${s}; margin: 0 !important; } }`;
+    pageStyle.textContent = `@page { size: ${s}; margin: 0 !important; }`;
     window.print();
   }
 
